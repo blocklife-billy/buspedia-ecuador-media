@@ -15,3 +15,6 @@ Las siguientes fotografías de muestra provienen de Wikimedia Commons bajo licen
 | `guayaquil/metrovia/metrovia-estacion-2009.jpg` | Sageo (Wikimedia Commons) | 2009-08-03 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:SageoEG_-_Metrov%C3%ADa_-_003.jpg |
 | `guayaquil/metrovia/metroquil-boca-9-2021.jpg` | Carlitos Manuel Ronquillo Ordóñez | 2021-05-08 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Metroquil_Parada_Boca_9.jpg |
 | `quito/urbano/cumanda-bus-2006.jpg` | Sylvain2803 (Wikimedia Commons) | 2006-06-01 | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Bus_Ecuador.jpg |
+| `cuenca/tranvia/tranvia-cuenca-centro-historico-2025.jpg` | Martín Vasco (Wikimedia Commons) | 2025-11-20 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Cuenca_tram_at_sunrise_in_the_historic_centre_of_Cuenca,_Ecuador.jpg |
+| `cuenca/tranvia/tranvia-cuenca-hermano-miguel-2025.jpg` | Martín Vasco (Wikimedia Commons) | 2025-11-20 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Cuenca_tram_at_Hermano_Miguel_stop_at_dusk.jpg |
+| `cuenca/tranvia/estacion-rio-tarqui-tranvia-2025.jpg` | SantosJD (Wikimedia Commons) | 2025-05-03 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Estacion_Rio_Tarqui_Tranvia.jpg |
